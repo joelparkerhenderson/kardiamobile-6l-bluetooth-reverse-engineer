@@ -1,0 +1,4 @@
+/target
+*.atc
+*.edf
+ecg_recording*.json

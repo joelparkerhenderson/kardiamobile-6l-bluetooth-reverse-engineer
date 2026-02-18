@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:crates.io)",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:docs.rs)",
+      "WebFetch(domain:www.edfplus.info)",
+      "WebFetch(domain:www.beaconzone.co.uk)",
+      "WebFetch(domain:pypi.org)",
+      "WebFetch(domain:joshuamcbruceer.com)",
+      "WebFetch(domain:raw.githubusercontent.com)",
+      "WebFetch(domain:kardia.com)",
+      "WebFetch(domain:www.alivetec.com)",
+      "WebFetch(domain:arxiv.org)",
+      "Bash(git clone:*)",
+      "Bash(cargo build:*)",
+      "Bash(cargo run:*)"
+    ]
+  }
+}
